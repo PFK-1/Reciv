@@ -13,7 +13,7 @@
         "type": "repo",
         "url": "https://github.com/SpacedOutChicken/Deciv-2.git",
         "ref": "master",
-        "pinnedCommit": ""
+        "pinnedCommit": "62c9a9e2e1b2d1431b3f8a14522f3e5abcc30718"
       },
       "includeInRecivVanilla": true,
       "integrationRole": "base-ruleset",
